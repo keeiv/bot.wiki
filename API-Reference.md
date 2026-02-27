@@ -1,3 +1,4 @@
+
 # API Reference
 
 This document provides comprehensive API documentation for the Discord bot, including core classes, methods, and interfaces.
